@@ -1,0 +1,39 @@
+# Private statements, ledgers and sidecars
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.csv
+!examples/*.csv
+*.xlsx
+*.xls
+*.zip
+*.log
+.env
+.env.*
+private/
+
+# Python environments, builds and test artifacts
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.coverage*
+htmlcov/
+.mypy_cache/
+.tmp/
+
+.git-init-backup/
+.local-history/
+
+# Local editors
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
