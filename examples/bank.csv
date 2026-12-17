@@ -1,0 +1,7 @@
+date,merchant,description,amount,direction,transaction_id,refund_of,status
+2026-03-01,校企实习中心,实习津贴,"2,800.00",income,B001,,posted
+2026-03-13,京东自营店,"键盘,鼠标",-239.90,expense,B002,,posted
+2026-03-16,京东自营店,退回鼠标,99.90,refund,B003,B002,posted
+2026-03-25,本人信用卡,信用卡还款,"-1,200.00",transfer,B004,,posted
+2026-03-27,校园书店,数据库教材,-46.30,expense,B005,,posted
+2026-03-29,城市公交,公交车,-1.00,expense,B006,,posted
